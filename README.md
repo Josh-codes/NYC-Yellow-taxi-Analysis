@@ -402,7 +402,7 @@ nyc-taxi-data-engineering/
 └── README.md
 
 ---
-
+---
 # 🎯 Business Questions
 
 The project was designed to answer:
@@ -430,6 +430,7 @@ The project was designed to answer:
 - Which borough generates the most revenue?
 - Where is taxi demand concentrated across NYC?
 
+---
 ---
 
 
