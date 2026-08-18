@@ -378,6 +378,7 @@ Manhattan dominates the dataset in terms of both taxi activity and revenue.
 
 The geographic dashboard uses NYC taxi-zone boundaries to visualize the concentration of demand across the city.
 
+
 ---
 
 # 📂 Project Structure
@@ -400,9 +401,9 @@ nyc-taxi-data-engineering/
 │   └── page_3_geographic.png
 |
 └── README.md
+```
+---
 
----
----
 # 🎯 Business Questions
 
 The project was designed to answer:
@@ -437,7 +438,7 @@ The project was designed to answer:
 # 🔗 Links
 
 **Looker Studio:**  
-[View Interactive Dashboard](YOUR_LOOKER_STUDIO_LINK)
+[View Interactive Dashboard](https://datastudio.google.com/reporting/b7474a88-8e4e-4829-8498-5cbb1b353948)
 
 **Dataset:** NYC Taxi Trip Data
 
